@@ -1,0 +1,6 @@
+department,patient_count,total_visits,avg_length_of_stay,avg_visit_frequency,readmission_rate,high_risk_pct,priority_score
+Cardiology,315,394,2.8,1.25,24.1,31.1,0.932
+General Medicine,419,573,2.65,1.37,18.3,29.8,0.889
+Endocrinology,410,540,2.8,1.32,19.1,29.3,0.887
+Emergency,341,412,2.81,1.21,16.7,32.3,0.871
+Outpatient,208,246,2.59,1.18,16.7,26.9,0.724

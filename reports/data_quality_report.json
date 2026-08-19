@@ -1,0 +1,164 @@
+{
+  "before_cleaning": {
+    "n_rows": 768,
+    "n_columns": 9,
+    "duplicate_rows": 0,
+    "missing_values_per_column": {
+      "pregnancies": 0,
+      "glucose": 0,
+      "blood_pressure": 0,
+      "skin_thickness": 0,
+      "insulin": 0,
+      "bmi": 0,
+      "diabetes_pedigree": 0,
+      "age": 0,
+      "outcome": 0
+    },
+    "zero_values_in_physio_columns": {
+      "glucose": 5,
+      "blood_pressure": 35,
+      "skin_thickness": 227,
+      "insulin": 374,
+      "bmi": 11
+    },
+    "dtypes": {
+      "pregnancies": "int64",
+      "glucose": "int64",
+      "blood_pressure": "int64",
+      "skin_thickness": "int64",
+      "insulin": "int64",
+      "bmi": "float64",
+      "diabetes_pedigree": "float64",
+      "age": "int64",
+      "outcome": "int64"
+    },
+    "numerical_ranges": {
+      "pregnancies": {
+        "min": 0.0,
+        "max": 17.0
+      },
+      "glucose": {
+        "min": 0.0,
+        "max": 199.0
+      },
+      "blood_pressure": {
+        "min": 0.0,
+        "max": 122.0
+      },
+      "skin_thickness": {
+        "min": 0.0,
+        "max": 99.0
+      },
+      "insulin": {
+        "min": 0.0,
+        "max": 846.0
+      },
+      "bmi": {
+        "min": 0.0,
+        "max": 67.1
+      },
+      "diabetes_pedigree": {
+        "min": 0.078,
+        "max": 2.42
+      },
+      "age": {
+        "min": 21.0,
+        "max": 81.0
+      },
+      "outcome": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "target_distribution": {
+      "0": 500,
+      "1": 268
+    }
+  },
+  "duplicates_removed": 0,
+  "outliers_capped_per_column": {
+    "glucose": 0,
+    "blood_pressure": 14,
+    "skin_thickness": 87,
+    "insulin": 346,
+    "bmi": 8,
+    "diabetes_pedigree": 29,
+    "age": 9
+  },
+  "after_cleaning": {
+    "n_rows": 768,
+    "n_columns": 9,
+    "duplicate_rows": 0,
+    "missing_values_per_column": {
+      "pregnancies": 0,
+      "glucose": 0,
+      "blood_pressure": 0,
+      "skin_thickness": 0,
+      "insulin": 0,
+      "bmi": 0,
+      "diabetes_pedigree": 0,
+      "age": 0,
+      "outcome": 0
+    },
+    "zero_values_in_physio_columns": {
+      "glucose": 0,
+      "blood_pressure": 0,
+      "skin_thickness": 0,
+      "insulin": 0,
+      "bmi": 0
+    },
+    "dtypes": {
+      "pregnancies": "int64",
+      "glucose": "float64",
+      "blood_pressure": "float64",
+      "skin_thickness": "float64",
+      "insulin": "float64",
+      "bmi": "float64",
+      "diabetes_pedigree": "float64",
+      "age": "int64",
+      "outcome": "int64"
+    },
+    "numerical_ranges": {
+      "pregnancies": {
+        "min": 0.0,
+        "max": 17.0
+      },
+      "glucose": {
+        "min": 44.0,
+        "max": 199.0
+      },
+      "blood_pressure": {
+        "min": 40.0,
+        "max": 104.0
+      },
+      "skin_thickness": {
+        "min": 14.5,
+        "max": 42.5
+      },
+      "insulin": {
+        "min": 112.875,
+        "max": 135.875
+      },
+      "bmi": {
+        "min": 18.2,
+        "max": 50.25
+      },
+      "diabetes_pedigree": {
+        "min": 0.078,
+        "max": 1.2
+      },
+      "age": {
+        "min": 21.0,
+        "max": 66.0
+      },
+      "outcome": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "target_distribution": {
+      "0": 500,
+      "1": 268
+    }
+  }
+}

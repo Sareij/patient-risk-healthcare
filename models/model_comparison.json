@@ -1,0 +1,73 @@
+{
+  "results": {
+    "logistic_regression": {
+      "accuracy": 0.7727,
+      "precision": 0.6418,
+      "recall": 0.7963,
+      "f1_score": 0.7107,
+      "roc_auc": 0.8315,
+      "confusion_matrix": [
+        [
+          76,
+          24
+        ],
+        [
+          11,
+          43
+        ]
+      ]
+    },
+    "decision_tree": {
+      "accuracy": 0.7468,
+      "precision": 0.6087,
+      "recall": 0.7778,
+      "f1_score": 0.6829,
+      "roc_auc": 0.7763,
+      "confusion_matrix": [
+        [
+          73,
+          27
+        ],
+        [
+          12,
+          42
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.7727,
+      "precision": 0.6667,
+      "recall": 0.7037,
+      "f1_score": 0.6847,
+      "roc_auc": 0.8335,
+      "confusion_matrix": [
+        [
+          81,
+          19
+        ],
+        [
+          16,
+          38
+        ]
+      ]
+    }
+  },
+  "best_model": "logistic_regression",
+  "selection_criterion": "highest F1-score (balances precision & recall)",
+  "features_used": [
+    "pregnancies",
+    "glucose",
+    "blood_pressure",
+    "skin_thickness",
+    "insulin",
+    "bmi",
+    "diabetes_pedigree",
+    "age",
+    "risk_factor_count",
+    "age_group",
+    "bmi_category"
+  ],
+  "train_size": 614,
+  "test_size": 154,
+  "random_state": 42
+}
